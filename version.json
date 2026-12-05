@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  38,
-    "notes":  "Sgt. Reyes has a new, more natural voice, and her talking follows the words",
-    "date":  "2026-12-05 12:49",
+    "build":  39,
+    "notes":  "New sounds: sniper shots, mortar launches, incoming shell whistles, flares, medkits, beach landings, naval guns, radio static when a squad is lost",
+    "date":  "2026-12-05 12:56",
     "patch":  ""
 }
