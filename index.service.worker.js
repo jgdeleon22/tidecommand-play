@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796491090|2587846';
+const CACHE_VERSION = '1796491866|2587021';
 /** @type {string} */
 const CACHE_PREFIX = 'Tide Command-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;

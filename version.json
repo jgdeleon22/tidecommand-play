@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  36,
-    "notes":  "Sound fixed on the web version, update check fixed",
-    "date":  "2026-12-05 12:18",
+    "build":  37,
+    "notes":  "Soldiers hold their weapons: rifles, rocket launchers and sniper rifles in hand, new aiming and running animations",
+    "date":  "2026-12-05 12:31",
     "patch":  ""
 }
