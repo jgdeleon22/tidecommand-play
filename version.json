@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  32,
-    "notes":  "Update checker fixes",
-    "date":  "2026-12-05 10:54",
+    "build":  33,
+    "notes":  "Fix update check on the web",
+    "date":  "2026-12-05 10:59",
     "patch":  ""
 }
