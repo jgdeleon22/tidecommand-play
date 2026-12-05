@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  35,
-    "notes":  "Buildings stand on the island ground (no square plates), sound plays with the iPhone silent switch on, easier Driftwood Atoll and late volcano islands",
-    "date":  "2026-12-05 12:00",
+    "build":  36,
+    "notes":  "Sound fixed on the web version, update check fixed",
+    "date":  "2026-12-05 12:18",
     "patch":  ""
 }
