@@ -1,7 +1,7 @@
-﻿{
+{
     "version":  "0.9",
-    "build":  31,
-    "notes":  "Over-the-air updates, new app icon, new defenses and destroyer",
-    "date":  "2026-12-05 10:51",
+    "build":  32,
+    "notes":  "Update checker fixes",
+    "date":  "2026-12-05 10:54",
     "patch":  ""
 }
