@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  49,
-    "notes":  "Sgt. Reyes: smoother lip movement, new F/V and L/TH mouth shapes, more natural head and breathing motion, she points when she tells you where to tap, and in battle she talks over the radio from a small headshot.",
-    "date":  "2026-12-06 16:57",
+    "build":  50,
+    "notes":  "Sgt. Reyes has a new, more natural voice, with lip sync timed to her words.",
+    "date":  "2026-12-06 17:39",
     "patch":  ""
 }
