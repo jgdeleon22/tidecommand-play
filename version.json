@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  47,
-    "notes":  "New lip sync for Sgt. Reyes: her mouth opens and closes with her words, and she stays calm while she talks. Smaller download.",
-    "date":  "2026-12-06 16:04",
+    "build":  48,
+    "notes":  "Sgt. Reyes now lip-syncs to her words with natural mouth shapes, blinks, and moves her head gently.",
+    "date":  "2026-12-06 16:43",
     "patch":  ""
 }
