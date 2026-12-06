@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  45,
-    "notes":  "Sgt. Reyes\u0027 lips move with her voice on iPhone and iPad again, and she no longer sways too fast while talking.",
-    "date":  "2026-12-06 13:50",
+    "build":  46,
+    "notes":  "Sgt. Reyes now moves calmly while she talks, and only her lips move with her words.",
+    "date":  "2026-12-06 15:04",
     "patch":  ""
 }
