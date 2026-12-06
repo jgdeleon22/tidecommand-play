@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  41,
-    "notes":  "Attack helicopter: build it at the Radar station (HQ 4, radar level 2). It escorts your squads, shoots nearby defenses and unlocks the Gunship run power. Fixed an error when winning with Anti-air teams alive.",
-    "date":  "2026-12-05 20:17",
+    "build":  42,
+    "notes":  "New troops: Combat engineers (barracks, HQ 2). They blow through walls with demolition charges and repair damaged jeeps and tanks.",
+    "date":  "2026-12-05 22:40",
     "patch":  ""
 }
