@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  50,
-    "notes":  "Sgt. Reyes has a new, more natural voice, with lip sync timed to her words.",
-    "date":  "2026-12-06 17:39",
+    "build":  51,
+    "notes":  "Sgt. Reyes now appears in full-motion, lip-synced video for her welcome, her first briefing and your first victory.",
+    "date":  "2026-12-06 18:03",
     "patch":  ""
 }
