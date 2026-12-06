@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  40,
-    "notes":  "Enemy gunships on Directorate and Ember islands, new Anti-air team (HQ level 3), easier first islands",
-    "date":  "2026-12-05 13:21",
+    "build":  41,
+    "notes":  "Attack helicopter: build it at the Radar station (HQ 4, radar level 2). It escorts your squads, shoots nearby defenses and unlocks the Gunship run power. Fixed an error when winning with Anti-air teams alive.",
+    "date":  "2026-12-05 20:17",
     "patch":  ""
 }
