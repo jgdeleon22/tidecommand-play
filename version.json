@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  42,
-    "notes":  "New troops: Combat engineers (barracks, HQ 2). They blow through walls with demolition charges and repair damaged jeeps and tanks.",
-    "date":  "2026-12-05 22:40",
+    "build":  43,
+    "notes":  "New: The Frostline, a third island chain of 16 snow islands held by the Northwind Pact (opens after the Ember Throne). Troops now hold the beach after landing until you give orders, with a new All squads button. Better lip sync for Sgt. Reyes. Smaller, faster graphics. Optional frame-rate readout in Settings.",
+    "date":  "2026-12-06 12:20",
     "patch":  ""
 }
