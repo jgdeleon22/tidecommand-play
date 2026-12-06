@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  44,
-    "notes":  "After landing, the camera now shows your troops on the beach, clear of Sgt. Reyes and the buttons, on any screen.",
-    "date":  "2026-12-06 13:46",
+    "build":  45,
+    "notes":  "Sgt. Reyes\u0027 lips move with her voice on iPhone and iPad again, and she no longer sways too fast while talking.",
+    "date":  "2026-12-06 13:50",
     "patch":  ""
 }
