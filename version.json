@@ -1,7 +1,7 @@
 {
     "version":  "0.9",
-    "build":  51,
-    "notes":  "Sgt. Reyes now appears in full-motion, lip-synced video for her welcome, her first briefing and your first victory.",
-    "date":  "2026-12-06 18:03",
+    "build":  52,
+    "notes":  "Longer build and research times (gems cost less per minute on long timers), Northwind tech research after the Ember Throne, easier late bosses",
+    "date":  "2026-12-11 13:07",
     "patch":  ""
 }
